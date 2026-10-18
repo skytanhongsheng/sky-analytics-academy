@@ -3109,6 +3109,34 @@
       .nav-cta { display: inline-flex; margin-left: auto; padding: 9px 14px; font-size: .8rem }
       .nav-toggle { margin-left: 0 }
     }
+
+      /* Pilot programme pricing */
+      .pilot-badge {
+        display: inline-flex; align-items: center; gap: 6px;
+        padding: 5px 14px; margin-bottom: 12px;
+        border-radius: 999px;
+        font-size: .74rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
+        color: #fff;
+        background: linear-gradient(135deg, #e05a5a, #c23b3b);
+        box-shadow: 0 4px 12px rgba(224, 90, 90, .35)
+      }
+      .pricebox .price-was {
+        font-size: 1.5rem;
+        text-decoration: line-through;
+        text-decoration-thickness: 3px;
+        text-decoration-color: #e05a5a
+      }
+      .pricebox .price-save { background: #e05a5a }
+      .pricebox .price-now strong { font-size: 4rem }
+      .pilot-note {
+        margin-top: 10px; font-size: .82rem; font-weight: 600;
+        color: var(--muted); letter-spacing: .02em
+      }
+      .pilot-note b { color: #c23b3b }
+      @media(max-width:560px) {
+        .pricebox .price-was { font-size: 1.25rem }
+        .pricebox .price-now strong { font-size: 3.2rem }
+      }
   </style>
     <section class="band band-mist" id="courses">
       <div class="wrap">
@@ -3125,8 +3153,13 @@
               <div style="text-align:center;">
   
                 <div class="pricebox">
-
-                  <div class="price-now"><strong>$1,880</strong><span>per student</span></div>
+                  <span class="pilot-badge">&#9733; Pilot Programme Price</span>
+                  <div class="pricebox-top">
+                    <s class="price-was">$1,880</s>
+                    <span class="price-save">Save 74% ($1,392)</span>
+                  </div>
+                  <div class="price-now"><strong>$488</strong><span>per student</span></div>
+                  <div class="pilot-note">Special <b>pilot programme</b> rate</div>
                   <ul class="price-pills">
                     <li><svg class="i">
                         <use href="#i-clock" />
@@ -3157,7 +3190,13 @@
               <div style="text-align:center;">
                 
                 <div class="pricebox">
-                  <div class="price-now"><strong>$3,880</strong><span>per student</span></div>
+                  <span class="pilot-badge">&#9733; Pilot Programme Price</span>
+                  <div class="pricebox-top">
+                    <s class="price-was">$3,880</s>
+                    <span class="price-save">Save 75% ($2,910)</span>
+                  </div>
+                  <div class="price-now"><strong>$970</strong><span>per student</span></div>
+                  <div class="pilot-note">Special <b>pilot programme</b> rate</div>
                   <ul class="price-pills">
                     <li><svg class="i">
                         <use href="#i-clock" />
@@ -3263,11 +3302,11 @@
             </p>
           </details>
           <details>
-            <summary>Is $1,880 worth it?<svg class="i">
+            <summary>Is $488 worth it?<svg class="i">
                 <use href="#i-chevron" />
               </svg></summary>
             <p>
-              You're not paying $1,880 for 40 hours of Excel lessons. You're paying for a structured path from your
+              You're not paying $488 for 40 hours of Excel lessons. You're paying for a structured path from your
               current Excel ability to exam readiness—with an instructor reviewing your work, preparing you with timed mocks, and supporting you through your certification attempts.
             </p>
           </details>
